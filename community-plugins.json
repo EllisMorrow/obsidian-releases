@@ -34507,7 +34507,7 @@
     "name": "Block Reference Enhancer",
     "author": "EllisMorrow",
     "description": "Render and navigate Logseq-style UUID block references and block embeds in Obsidian, with outlines, backlinks, and page-property/YAML sync. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "msjsc001/obsidian-block-reference-enhancer"
+    "repo": "EllisMorrow/obsidian-block-reference-enhancer"
   },
   {
     "id": "swift-snippets",
